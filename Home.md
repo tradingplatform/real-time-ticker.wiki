@@ -3,4 +3,8 @@
 ![High Level Overview Diagram](https://github.com/tradingplatform/real-time-ticker/blob/development/doc/trade-platform-layers.png)
 
 ## Notes
-As you can see, the WebSockets server is externally dependent on the base ZMQ server. Not the best of designs since we now have an extra point of failure from a job scheduling point of view. I'm planning to collapse the WebSockets server into the ZMQ server, which will then become more of a universal server which will eventually provide services over ZMQ (as its native service), as well as WebSockets and REST.
+As you can see, the WebSockets server is externally dependent on the base ZMQ server. 
+
+Not the best of designs since we now have an extra point of failure from a job scheduling point of view. 
+
+I'm planning to collapse the WebSockets server into the ZMQ server, which will then become more of a universal server which will eventually provide services over ZMQ (as its native service), as well as WebSockets and REST.
