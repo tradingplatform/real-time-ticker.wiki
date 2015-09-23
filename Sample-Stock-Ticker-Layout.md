@@ -1,0 +1,1 @@
+#Sample Stock Ticker Layout
