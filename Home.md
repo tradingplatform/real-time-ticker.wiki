@@ -1,1 +1,2 @@
-Welcome to the real-time-ticker wiki!
+# Current high-level overview
+
