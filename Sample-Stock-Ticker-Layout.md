@@ -1,1 +1,1 @@
-#Sample Stock Ticker Layout
+![Sample Layout!](https://github.com/tradingplatform/real-time-ticker/blob/development/doc/sample-ticker-layout.png)
