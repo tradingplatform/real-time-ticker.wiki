@@ -2,10 +2,10 @@
 WebSocket communications with the MarketData server is fairly straightforward.
 
 The javascript code for opening a websocket connection to the MarketData server looks essentially like this:
+
 <pre>
 var wsConnection = window.WebSocket || window.MozWebSocket;
-window.ws = new wsConnection('ws://10.1.102.72:**2222**/'); // <--- REMEMBER THE PORT, LOL!
-</pre>
+window.ws = new wsConnection('ws://10.1.102.72:**2222**/'); // REMEMBER THE PORT, LOL!
 
 // when the server sends messages down to the client, this is called
 ws.onmessage = function (evt) {
@@ -22,6 +22,7 @@ ws.onopen = function () {
 ws.onclose = function () {
     // perform any actions relevant to post-closure tasks
 }
+
 </pre>
 
 ### Considerations
